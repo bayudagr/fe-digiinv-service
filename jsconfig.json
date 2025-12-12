@@ -1,0 +1,55 @@
+{
+    "compilerOptions": {
+        "target": "ES2017",
+        "lib": ["DOM", "ES2021"],
+        "jsx": "react-jsx",
+        "module": "ESNext",
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "noImplicitAny": false,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": true,
+        "noImplicitThis": true,
+        "alwaysStrict": true,
+        "noImplicitReturns": true,
+        "noFallthroughCasesInSwitch": true,
+        "allowJs": true,
+        "allowSyntheticDefaultImports": true,
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "disableSizeLimit": true,
+        "outDir": "build",
+        "baseUrl": ".",
+        "paths": {
+            "assets/*": ["./src/assets/*"],
+            "pages/*": ["./src/pages/*"],
+            "component/*": ["./src/component/*"],
+            "context/*": ["./src/context/*"],
+            "helper/*": ["./src/helper/*"],
+            "lib/*": ["./src/lib/*"]
+        },
+        "plugins": [
+            {
+                "name": "typescript-styled-plugin"
+            }
+        ]
+    },
+    "exclude": [
+        "./node_modules",
+        "**/node_modules/*",
+        ".npm",
+        ".npm-tmp",
+        ".git",
+        "node_modules",
+        "build"
+    ],
+    "include": [
+        "./src/**/*.d.ts",
+        "./src/**/*.ts",
+        "./src/**/*.tsx",
+        "./src/**/*.js"
+    ]
+}

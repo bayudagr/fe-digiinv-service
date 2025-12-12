@@ -1,0 +1,76 @@
+@import "./variable.less";
+@import "./Dynamic.less";
+@import "./themes/Default.less";
+
+body,
+html {
+    font-family: var(--font-family);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box; /* Ensures all elements inherit border-box behavior */
+}
+
+* {
+    &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: rgba(0, 0, 0, 0.06);
+        border-radius: 4px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 6px;
+    }
+}
+
+.clearfix::after {
+    content: ""; /* Must be present */
+    display: table; /* Ensures it acts like a block element */
+    clear: both; /* The core command that resolves the floating issue */
+}
+
+.invtee-base-layout {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    width: 100vw;
+    background: var(--light-primary-color);
+}
+
+.invtee-cover-layout {
+    flex: 1;
+}
+
+.invtee-main-layout {
+    position: relative;
+    max-width: 100%;
+    width: 100%;
+}
+
+.invtee-cover-wrapper {
+    height: 100vh;
+}
+
+.invtee-abs-full {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+@media screen and (min-width: 768px) {
+    .invtee-main-layout {
+        width: 380px;
+    }
+}

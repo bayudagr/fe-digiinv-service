@@ -1,0 +1,289 @@
+// Cover Section Styles
+.invtee-cover-container {
+    height: 100vh;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transition: opacity 1s ease-in, margin-top 1s ease-out 0.5s;
+}
+
+.invtee-cover-container-show {
+    opacity: 1;
+    margin-top: 0;
+}
+
+.invtee-cover-container-dismissed {
+    opacity: 0;
+    margin-top: -100vh;
+}
+
+.invtee-cover-wrapper {
+    max-height: 400px;
+    bottom: 0;
+    margin: 36px 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+}
+
+.invtee-main-title {
+    position: relative;
+    margin: 38px 0;
+}
+
+.invtee-main-title-first,
+.invtee-main-title-second,
+.invtee-main-title-third,
+.invtee-main-receiver-greetings,
+.invtee-main-receiver-name,
+.invtee-main-receiver-note,
+.invtee-main-btn-open-invitation {
+    display: flex;
+    justify-content: center;
+}
+
+.invtee-main-title-second {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 15px;
+}
+
+.invtee-main-title-third {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 60px;
+}
+
+.invtee-main-receiver {
+    position: relative;
+    margin-top: 50px;
+}
+
+.invtee-cover-wrapper {
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+
+.invtee-main-btn-open-invitation {
+    margin-top: 12px;
+}
+
+.invtee-main-btn-open-invitation button {
+    transform: scale(1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.invtee-main-btn-open-invitation button:hover,
+.invtee-main-btn-open-invitation button:active {
+    transform: scale(0.9);
+}
+
+.invtee-main-btn-open-invitation .ant-btn {
+    /* Override the default primary color */
+    border-color: #fff !important;
+    color: #fff !important;
+}
+
+.invtee-main-btn-open-invitation .ant-btn:hover,
+.invtee-main-btn-open-invitation .ant-btn:active {
+    /* Ensure hover/focus states also use your custom color */
+    border-color: #fff !important;
+    color: #fff !important;
+}
+
+// Hero Section Styles
+.invtee-hero-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.invtee-hero-wrapper {
+    max-height: 400px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 100px 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 100px;
+    position: absolute;
+    transform: scale(1);
+    transition: transform 0.5s ease-in;
+}
+
+.invtee-hero-countdown {
+    padding: 0 36px;
+    margin-bottom: 24px;
+}
+
+.invtee-hero-countdown .ant-space {
+    row-gap: 0;
+}
+
+.invtee-countdown-timer,
+.invtee-countdown-timer-text {
+    color: #fff;
+}
+
+.invtee-countdown-timer {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.invtee-countdown-timer-text {
+    font-size: 12px;
+}
+
+.invtee-arrow-down-pulse {
+    position: relative;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.invtee-arrow-down-pulse .invtee-arrow-down-pulse-first,
+.invtee-arrow-down-pulse .invtee-arrow-down-pulse-second {
+    color: #ddd;
+    font-size: 24px;
+    font-weight: 600;
+    position: absolute;
+}
+
+.invtee-arrow-down-pulse .invtee-arrow-down-pulse-first {
+    animation: pulse-fade-1 2s linear 0s infinite alternate;
+}
+
+.invtee-arrow-down-pulse .invtee-arrow-down-pulse-second {
+    top: 12px;
+    animation: pulse-fade-2 2s linear 0s infinite alternate;
+}
+
+@keyframes pulse-fade-1 {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes pulse-fade-2 {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+// Content Section Styles
+// Content Bio
+.invtee-content-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.invtee-content-wrapper {
+    height: 100vh;
+    overflow: auto;
+}
+
+.invtee-content-overlay {
+    height: 100vh;
+    width: 100%;
+}
+
+.invtee-content-bio-elem-start {
+    background: #fff;
+    width: 100%;
+    height: 100px;
+    clip-path: polygon(
+        0% 100%,
+        0% 75%,
+        25% 50%,
+        50% 75%,
+        75% 25%,
+        100% 75%,
+        100% 100%
+    );
+}
+
+.invtee-content-bio-intro-wrapper {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.invtee-content-bio-title {
+    padding-top: 24px;
+    text-align: center;
+}
+
+.invtee-content-bio-photo-wrapper {
+    margin-top: 36px;
+    background-image: radial-gradient(
+        circle at center,
+        rgba(255, 255, 255, 1) 20%,
+        rgba(255, 255, 255, 0) 100%
+    );
+}
+
+.invtee-content-bio-photo {
+    max-width: 60%;
+    aspect-ratio: 19 / 22;
+    position: relative;
+    border: none;
+    outline: none;
+}
+
+.invtee-content-bio-photo-bride {
+    border-radius: 0 calc(70 / 190 * 100%);
+    overflow: hidden;
+    float: left;
+    justify-content: right;
+    align-items: end;
+    outline: none;
+    border: none;
+}
+
+.invtee-content-bio-photo-groom {
+    border-radius: calc(70 / 190 * 100%) 0;
+    overflow: hidden;
+    float: right;
+    margin-top: calc(-50 / 220 * 100%);
+}
+
+.invtee-content-bio-photo-bride-intersection {
+    width: 40%;
+    height: 38%;
+    border-start-start-radius: 100%;
+    background: #fff;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+// Content Event
+.invtee-content-event-wrapper {
+    padding: 46px 24px;
+}
